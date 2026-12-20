@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const apiKey = process.env.REACT_APP_OPENAI_API_KEY; 
+const apiKey = import.meta.env.REACT_APP_OPENAI_API_KEY; 
 
 export const getBotResponse = async (userMessage) => {
     try{
